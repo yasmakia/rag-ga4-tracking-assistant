@@ -1,0 +1,145 @@
+[
+  {
+    "question": "Why don't my event parameters show up in GA4 reports?",
+    "expected_source": "ga4_custom_dimensions.md",
+    "expected_keywords": [
+      "custom dimension"
+    ]
+  },
+  {
+    "question": "How many event-scoped custom dimensions can a standard GA4 property have?",
+    "expected_source": "ga4_custom_dimensions.md",
+    "expected_keywords": [
+      "50"
+    ]
+  },
+  {
+    "question": "Is a new custom dimension applied to past data?",
+    "expected_source": "ga4_custom_dimensions.md",
+    "expected_keywords": [
+      "retroactive"
+    ]
+  },
+  {
+    "question": "At what scroll depth does the enhanced measurement scroll event fire?",
+    "expected_source": "ga4_events.md",
+    "expected_keywords": [
+      "90"
+    ]
+  },
+  {
+    "question": "What is the maximum length of a GA4 event name?",
+    "expected_source": "ga4_events.md",
+    "expected_keywords": [
+      "40"
+    ]
+  },
+  {
+    "question": "What are the four categories of GA4 events?",
+    "expected_source": "ga4_events.md",
+    "expected_keywords": [
+      "recommended",
+      "custom"
+    ]
+  },
+  {
+    "question": "What is the new name of conversions in GA4?",
+    "expected_source": "ga4_conversions_ecommerce.md",
+    "expected_keywords": [
+      "key event"
+    ]
+  },
+  {
+    "question": "Which parameters should the purchase event include?",
+    "expected_source": "ga4_conversions_ecommerce.md",
+    "expected_keywords": [
+      "transaction_id",
+      "currency"
+    ]
+  },
+  {
+    "question": "Why should I push ecommerce null to the data layer?",
+    "expected_source": "ga4_conversions_ecommerce.md",
+    "expected_keywords": [
+      "previous"
+    ]
+  },
+  {
+    "question": "How does GA4 deduplicate purchases?",
+    "expected_source": "ga4_conversions_ecommerce.md",
+    "expected_keywords": [
+      "transaction"
+    ]
+  },
+  {
+    "question": "What is the difference between a tag, a trigger and a variable in GTM?",
+    "expected_source": "gtm_basics.md",
+    "expected_keywords": [
+      "trigger"
+    ]
+  },
+  {
+    "question": "How do I test my GTM container before publishing?",
+    "expected_source": "gtm_basics.md",
+    "expected_keywords": [
+      "preview"
+    ]
+  },
+  {
+    "question": "How do I send a custom event to the data layer?",
+    "expected_source": "gtm_datalayer.md",
+    "expected_keywords": [
+      "push"
+    ]
+  },
+  {
+    "question": "Why is my data layer variable undefined?",
+    "expected_source": "gtm_datalayer.md",
+    "expected_keywords": [
+      "before"
+    ]
+  },
+  {
+    "question": "How do I read a nested key like transaction_id in a Data Layer Variable?",
+    "expected_source": "gtm_datalayer.md",
+    "expected_keywords": [
+      "dot"
+    ]
+  },
+  {
+    "question": "What are the Consent Mode v2 parameters?",
+    "expected_source": "consent_mode.md",
+    "expected_keywords": [
+      "ad_user_data",
+      "ad_personalization"
+    ]
+  },
+  {
+    "question": "What is the difference between basic and advanced Consent Mode?",
+    "expected_source": "consent_mode.md",
+    "expected_keywords": [
+      "cookieless"
+    ]
+  },
+  {
+    "question": "GA4 shows no data at all, what should I check?",
+    "expected_source": "troubleshooting.md",
+    "expected_keywords": [
+      "measurement id"
+    ]
+  },
+  {
+    "question": "Why do I have duplicate page views?",
+    "expected_source": "troubleshooting.md",
+    "expected_keywords": [
+      "twice"
+    ]
+  },
+  {
+    "question": "My payment provider appears as a referral source, how do I fix it?",
+    "expected_source": "troubleshooting.md",
+    "expected_keywords": [
+      "unwanted referral"
+    ]
+  }
+]
