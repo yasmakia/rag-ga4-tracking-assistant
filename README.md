@@ -4,7 +4,7 @@
 
 A **RAG (Retrieval-Augmented Generation)** assistant that answers Google Analytics 4 (GA4) and Google Tag Manager (GTM) tracking questions, built with Python, Claude, embeddings and a ChromaDB vector database, and evaluated on 20 test questions.
 
-**🔗 Live demo:** _coming soon (Hugging Face Spaces)_
+**🔗 Live demo:** [rag-ga4-tracking-assistant.streamlit.app](https://rag-ga4-tracking-assistant.streamlit.app/)
 
 ## What it does
 
@@ -33,7 +33,7 @@ User question ──► embedding ──► ChromaDB similarity search (top 4)
 | LLM | Claude (Anthropic API), model configurable with `CLAUDE_MODEL` |
 | Embeddings | `all-MiniLM-L6-v2` (local, free, via ChromaDB) |
 | Vector database | ChromaDB (persistent, cosine similarity) |
-| Interface | Streamlit |
+| Interface | Streamlit, deployed on Streamlit Community Cloud |
 | Evaluation | 20 questions, Hit@1 / Hit@4 / MRR + answer keyword check |
 
 ## Project structure
@@ -72,10 +72,10 @@ python evaluate.py --generate  # + answer quality (uses the API)
 
 Retrieval metrics are computed automatically by GitHub Actions on every push (see the badge above). The only question not ranked first ("Why should I push ecommerce null to the data layer?") retrieved the right source in 2nd position, because the topic is also covered in the data layer notes.
 
-## Deploy the demo on Hugging Face Spaces
+## Deploy the demo (Streamlit Community Cloud)
 
-1. Create a new Space with the **Streamlit** SDK and push these files.
-2. In *Settings → Variables and secrets*, add `ANTHROPIC_API_KEY` as a **secret** (never in the code).
+1. On [share.streamlit.io](https://share.streamlit.io), create an app from this repository with `app.py` as the main file (Python 3.11).
+2. In *Advanced settings → Secrets*, add `ANTHROPIC_API_KEY = "..."` (never in the code).
 3. Cost protection is built in: 10 questions per visitor session, 200 questions per day globally, answers capped at 600 tokens. Also set a monthly spend limit in the Anthropic console.
 
 ## Limitations and next steps
