@@ -56,7 +56,12 @@ if st.button("Ask", type="primary") and question.strip():
     else:
         with st.spinner("Searching the knowledge base and generating the answer..."):
             start = time.time()
-            result = answer(question.strip())
+            try:
+                result = answer(question.strip())
+            except Exception as exc:  # never show a raw traceback to visitors
+                print(f"RAG error: {exc!r}")
+                st.error("The assistant is temporarily unavailable. Please try again later.")
+                st.stop()
         st.session_state.asked += 1
         daily_count(increment=True)
         st.markdown(result["answer"])
