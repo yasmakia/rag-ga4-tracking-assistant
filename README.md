@@ -1,5 +1,7 @@
 # RAG GA4 & GTM Tracking Assistant — Retrieval-Augmented Generation with Claude
 
+[![Evaluate RAG](https://github.com/yasmakia/rag-ga4-tracking-assistant/actions/workflows/evaluate.yml/badge.svg)](https://github.com/yasmakia/rag-ga4-tracking-assistant/actions/workflows/evaluate.yml)
+
 A **RAG (Retrieval-Augmented Generation)** assistant that answers Google Analytics 4 (GA4) and Google Tag Manager (GTM) tracking questions, built with Python, Claude, embeddings and a ChromaDB vector database, and evaluated on 20 test questions.
 
 **🔗 Live demo:** _coming soon (Hugging Face Spaces)_
@@ -64,10 +66,11 @@ python evaluate.py --generate  # + answer quality (uses the API)
 
 | Metric | Result |
 |---|---|
-| Hit@1 (right source ranked first) | _run evaluate.py_ |
-| Hit@4 (right source in the top 4) | _run evaluate.py_ |
-| MRR | _run evaluate.py_ |
-| Answers containing expected keywords | _run evaluate.py --generate_ |
+| Hit@1 (right source ranked first) | **95%** (19/20) |
+| Hit@4 (right source in the top 4) | **100%** (20/20) |
+| MRR (mean reciprocal rank) | **0.97** |
+
+Retrieval metrics are computed automatically by GitHub Actions on every push (see the badge above). The only question not ranked first ("Why should I push ecommerce null to the data layer?") retrieved the right source in 2nd position, because the topic is also covered in the data layer notes.
 
 ## Deploy the demo on Hugging Face Spaces
 
