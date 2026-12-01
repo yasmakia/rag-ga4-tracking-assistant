@@ -9,6 +9,14 @@ from __future__ import annotations
 
 import os
 import re
+import sys
+
+# Streamlit Community Cloud ships an old SQLite; ChromaDB needs >= 3.35.
+try:
+    __import__("pysqlite3")
+    sys.modules["sqlite3"] = sys.modules.pop("pysqlite3")
+except ImportError:
+    pass
 from dataclasses import dataclass
 from pathlib import Path
 
