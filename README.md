@@ -6,6 +6,8 @@ A **RAG (Retrieval-Augmented Generation)** assistant that answers Google Analyti
 
 **🔗 Live demo:** [rag-ga4-tracking-assistant.streamlit.app](https://rag-ga4-tracking-assistant.streamlit.app/)
 
+**📝 Article:** [I built a RAG assistant that answers GA4 and GTM tracking questions](https://dev.to/yasmakia/i-built-a-rag-assistant-that-answers-ga4-and-gtm-tracking-questions-3pkm) (dev.to)
+
 ## What it does
 
 Ask a tracking question such as *"Why don't my event parameters appear in GA4 reports?"* and the assistant:
