@@ -11,7 +11,7 @@ GA4 has four categories of events:
 - Custom events, any name you define yourself.
 
 ## Naming rules
-Event names are case sensitive, must start with a letter, can contain letters, numbers and underscores, and are limited to 40 characters. Do not use reserved prefixes such as `google_`, `ga_` or `firebase_`. A property can have up to 500 distinct event names for web data streams.
+Event names are case sensitive, must start with a letter, can contain letters, numbers and underscores, and are limited to 40 characters. Do not use reserved prefixes such as `google_`, `ga_` or `firebase_`. Web data streams have no limit on the number of distinct event names; the limit of 500 applies to app data streams, per app user.
 
 ## Enhanced measurement scroll event
 The enhanced measurement `scroll` event only fires once per page, when the user reaches 90% of the page depth. To track 25%, 50% or 75% depth you need a custom implementation, usually with a Scroll Depth trigger in Google Tag Manager.
