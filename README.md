@@ -87,4 +87,4 @@ Retrieval metrics are computed automatically by GitHub Actions on every push (se
 
 ## Author
 
-**Yasmine Makia** — Digital Product Owner, former full-stack developer, web analytics & data.
+**Yasmine Makia** — Data Analyst: tracking, GA4/GTM, RAG & LLM. Former full-stack developer.
